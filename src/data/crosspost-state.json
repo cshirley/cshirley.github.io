@@ -823,17 +823,6 @@
     }
   },
   "2026-11-18-database-bill-is-a-design-smell": {
-    "linkedin": {
-      "status": "needs-review",
-      "attemptId": "64bd5607-f895-4b36-9f75-a21fda8794d4",
-      "reservedAt": "2026-12-02T08:19:07.872Z",
-      "sourceSha": "a0a326a2cbe7be5d85db8b4221904ff9900f137d",
-      "sourceUrl": "https://www.shirleyconsulting.co.uk/architecture/2026/11/18/database-bill-is-a-design-smell.html",
-      "mode": "link-post",
-      "provenance": {
-        "runUrl": "https://github.com/cshirley/cshirley.github.io/actions/runs/46840001426"
-      }
-    },
     "medium": {
       "status": "published",
       "attemptId": "c3243aa3-c08c-4542-b98b-960b85bb9cc6",
