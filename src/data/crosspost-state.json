@@ -823,6 +823,17 @@
     }
   },
   "2026-11-18-database-bill-is-a-design-smell": {
+    "linkedin": {
+      "status": "needs-review",
+      "attemptId": "e1d98d93-3c2c-42d2-a4d2-a8988b5699bf",
+      "reservedAt": "2026-12-02T10:59:46.986Z",
+      "sourceSha": "e9ed697a4c05384c2a3b29e0370bfe715eafe94f",
+      "sourceUrl": "https://www.shirleyconsulting.co.uk/architecture/2026/11/18/database-bill-is-a-design-smell.html",
+      "mode": "link-post",
+      "provenance": {
+        "runUrl": "https://github.com/cshirley/cshirley.github.io/actions/runs/46866556992"
+      }
+    },
     "medium": {
       "status": "published",
       "attemptId": "c3243aa3-c08c-4542-b98b-960b85bb9cc6",
@@ -856,6 +867,19 @@
       "externalId": "faa7a9a40168",
       "url": "https://medium.com/@clive-shirley/one-document-cant-both-instruct-agents-and-police-prs-faa7a9a40168",
       "at": "2026-11-25T19:26:25.908Z"
+    }
+  },
+  "2026-12-02-server-driven-partner-sso-launcher": {
+    "medium": {
+      "status": "needs-review",
+      "attemptId": "88ebd53e-68fb-43a3-a956-a716e3e83682",
+      "reservedAt": "2026-12-02T10:59:46.986Z",
+      "sourceSha": "e9ed697a4c05384c2a3b29e0370bfe715eafe94f",
+      "sourceUrl": "https://www.shirleyconsulting.co.uk/architecture/2026/12/02/server-driven-partner-sso-launcher.html",
+      "mode": "public",
+      "provenance": {
+        "runUrl": "https://github.com/cshirley/cshirley.github.io/actions/runs/46866556992"
+      }
     }
   }
 }
