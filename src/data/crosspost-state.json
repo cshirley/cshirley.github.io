@@ -823,17 +823,6 @@
     }
   },
   "2026-11-18-database-bill-is-a-design-smell": {
-    "linkedin": {
-      "status": "needs-review",
-      "attemptId": "c24c846e-6ceb-4d83-a9cc-6168e800b88b",
-      "reservedAt": "2026-12-10T00:12:56.671Z",
-      "sourceSha": "2c4d26eb6f8d65b31ab1d1f3c5585bc0c058beb2",
-      "sourceUrl": "https://www.shirleyconsulting.co.uk/architecture/2026/11/18/database-bill-is-a-design-smell.html",
-      "mode": "link-post",
-      "provenance": {
-        "runUrl": "https://github.com/cshirley/cshirley.github.io/actions/runs/48437502796"
-      }
-    },
     "medium": {
       "status": "published",
       "attemptId": "c3243aa3-c08c-4542-b98b-960b85bb9cc6",
@@ -889,7 +878,7 @@
   },
   "2026-12-09-one-layout-two-keyboards": {
     "medium": {
-      "status": "needs-review",
+      "status": "published",
       "attemptId": "1ea49133-df59-40b3-8218-3c1b869ab231",
       "reservedAt": "2026-12-10T00:12:56.671Z",
       "sourceSha": "2c4d26eb6f8d65b31ab1d1f3c5585bc0c058beb2",
@@ -897,7 +886,12 @@
       "mode": "public",
       "provenance": {
         "runUrl": "https://github.com/cshirley/cshirley.github.io/actions/runs/48437502796"
-      }
+      },
+      "attemptedAt": "2026-12-10T00:13:20.418Z",
+      "publication": "Notes from the build",
+      "externalId": "27fb6a8cfd7e",
+      "url": "https://medium.com/@clive-shirley/one-layout-two-keyboards-keeping-a-keymap-reproducible-27fb6a8cfd7e",
+      "at": "2026-12-10T00:13:22.769Z"
     }
   }
 }
