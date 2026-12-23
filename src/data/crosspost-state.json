@@ -823,17 +823,6 @@
     }
   },
   "2026-11-18-database-bill-is-a-design-smell": {
-    "linkedin": {
-      "status": "needs-review",
-      "attemptId": "5cd6edb0-9261-4f45-896d-41249473a0be",
-      "reservedAt": "2026-12-23T16:44:27.138Z",
-      "sourceSha": "22a89305c370e9c8d005893d3a704d713b1f2b90",
-      "sourceUrl": "https://www.shirleyconsulting.co.uk/architecture/2026/11/18/database-bill-is-a-design-smell.html",
-      "mode": "link-post",
-      "provenance": {
-        "runUrl": "https://github.com/cshirley/cshirley.github.io/actions/runs/51385006666"
-      }
-    },
     "medium": {
       "status": "published",
       "attemptId": "c3243aa3-c08c-4542-b98b-960b85bb9cc6",
@@ -925,7 +914,7 @@
   },
   "2026-12-23-temporal-is-a-capacity-decision": {
     "medium": {
-      "status": "needs-review",
+      "status": "published",
       "attemptId": "1a718fc8-4a42-438a-8dd4-94122ae3a3bf",
       "reservedAt": "2026-12-23T16:44:27.138Z",
       "sourceSha": "22a89305c370e9c8d005893d3a704d713b1f2b90",
@@ -933,7 +922,12 @@
       "mode": "public",
       "provenance": {
         "runUrl": "https://github.com/cshirley/cshirley.github.io/actions/runs/51385006666"
-      }
+      },
+      "attemptedAt": "2026-12-23T16:44:50.016Z",
+      "publication": "Notes from the build",
+      "externalId": "d3724f22b3c2",
+      "url": "https://medium.com/@clive-shirley/camunda-to-temporal-is-a-capacity-decision-not-a-cost-saving-d3724f22b3c2",
+      "at": "2026-12-23T16:44:51.711Z"
     }
   }
 }
