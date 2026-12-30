@@ -823,6 +823,17 @@
     }
   },
   "2026-11-18-database-bill-is-a-design-smell": {
+    "linkedin": {
+      "status": "needs-review",
+      "attemptId": "8a7906c0-7aa0-47ff-8cbb-cc17b1427421",
+      "reservedAt": "2026-12-30T17:08:58.356Z",
+      "sourceSha": "20285a426d368467795958bc05778918b1e05b9b",
+      "sourceUrl": "https://www.shirleyconsulting.co.uk/architecture/2026/11/18/database-bill-is-a-design-smell.html",
+      "mode": "link-post",
+      "provenance": {
+        "runUrl": "https://github.com/cshirley/cshirley.github.io/actions/runs/52798797876"
+      }
+    },
     "medium": {
       "status": "published",
       "attemptId": "c3243aa3-c08c-4542-b98b-960b85bb9cc6",
@@ -928,6 +939,19 @@
       "externalId": "d3724f22b3c2",
       "url": "https://medium.com/@clive-shirley/camunda-to-temporal-is-a-capacity-decision-not-a-cost-saving-d3724f22b3c2",
       "at": "2026-12-23T16:44:51.711Z"
+    }
+  },
+  "2026-12-30-clinical-rules-as-versioned-data": {
+    "medium": {
+      "status": "needs-review",
+      "attemptId": "3da1c4f8-ac59-471e-bd5b-f874b82379bb",
+      "reservedAt": "2026-12-30T17:08:58.356Z",
+      "sourceSha": "20285a426d368467795958bc05778918b1e05b9b",
+      "sourceUrl": "https://www.shirleyconsulting.co.uk/architecture/2026/12/30/clinical-rules-as-versioned-data.html",
+      "mode": "public",
+      "provenance": {
+        "runUrl": "https://github.com/cshirley/cshirley.github.io/actions/runs/52798797876"
+      }
     }
   }
 }
